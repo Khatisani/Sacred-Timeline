@@ -226,3 +226,86 @@ export default function SagaLoreView({
                 style={{
                   display: 'grid',
                   gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+                  gap: '1.25rem',
+                }}
+              >
+                {saga.infinityStones.map((stone) => (
+                  <div
+                    key={stone.name}
+                    className="comic-panel"
+                    style={{
+                      padding: '1.35rem',
+                      borderColor: stone.color,
+                      background: 'rgba(18, 16, 22, 0.95)',
+                    }}
+                  >
+                    <h3 style={{ fontSize: '1.45rem', color: stone.color, marginBottom: '0.45rem' }}>
+                      {stone.name}
+                    </h3>
+                    <p style={{ fontSize: '0.94rem', lineHeight: 1.5, color: '#e2dce8', marginBottom: '0.9rem' }}>
+                      {stone.power}
+                    </p>
+
+                    <div style={{ fontSize: '0.78rem', fontWeight: 700, color: '#ffd60a', marginBottom: '0.45rem' }}>
+                      KEY MOVIES TO WATCH (CLICK TO OPEN):
+                    </div>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+                      {stone.movies.map((movieTitle) => (
+                        <button
+                          key={movieTitle}
+                          type="button"
+                          onClick={() => handleOpenMovieByTitle(movieTitle)}
+                          style={{
+                            background: '#2b2438',
+                            color: '#fff',
+                            border: '2px solid #0a090c',
+                            borderRadius: '4px',
+                            padding: '0.25rem 0.55rem',
+                            fontSize: '0.8rem',
+                            fontWeight: 700,
+                            cursor: 'pointer',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '0.3rem',
+                          }}
+                        >
+                          <Film size={13} color={stone.color} />
+                          {movieTitle}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Movies in This Saga Timeline */}
+          <section>
+            <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: '#fff' }}>
+              {saga.title} CHRONOLOGICAL ISSUES ({sagaMovies.length})
+            </h2>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))',
+                gap: '1.35rem',
+              }}
+            >
+              {sagaMovies.map((movie) => (
+                <MovieCard
+                  key={movie.id}
+                  movie={movie}
+                  progress={movieProgress[movie.id]}
+                  customImage={customMovieImages?.[movie.id]}
+                  isCurrent={false}
+                  onSelectMovie={onSelectMovie}
+                />
+              ))}
+            </div>
+          </section>
+        </div>
+      </motion.div>
+    </div>
+  );
+}
