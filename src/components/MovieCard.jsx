@@ -68,9 +68,10 @@ export default function MovieCard({
       {/* Movie Poster Slot */}
       <div
         style={{
-          height: '210px',
+          aspectRatio: '2 / 3',
+          width: '100%',
           background: posterSrc
-            ? `url(${posterSrc}) 0% 5% /cover no-repeat`
+            ? `url(${posterSrc}) 50% 15% / cover no-repeat`
             : 'linear-gradient(135deg, #2b2438 0%, #16121e 100%)',
           position: 'relative',
           display: 'flex',

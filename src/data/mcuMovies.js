@@ -21,6 +21,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Space Stone'],
+    defaultPoster: '/posters/cap-marvel.png',
     synopsis: 'Carol Danvers uncovers her human past and cosmic powers amid a galactic Kree-Skrull war on 1990s Earth.',
   },
   {
@@ -32,6 +33,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/iron-man-1.png',
     synopsis: 'Billionaire inventor Tony Stark builds a high-tech armored suit to escape captivity and becomes Iron Man.',
   },
   {
@@ -43,6 +45,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/iron-man-2.png',
     synopsis: 'Tony Stark faces palladium poisoning, government pressure, and vengeful physicist Ivan Vanko while S.H.I.E.L.D. evaluates him.',
   },
   {
@@ -54,6 +57,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/hulk.png',
     synopsis: 'Bruce Banner searches for a cure for his gamma radiation condition while evading General Ross and the Abomination.',
   },
   {
@@ -65,6 +69,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/thor-1.png',
     synopsis: 'Cast out of Asgard to New Mexico, Thor must prove himself worthy to reclaim Mjolnir and stop Loki’s scheme.',
   },
   {
@@ -76,6 +81,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Space Stone', 'Mind Stone'],
+    defaultPoster: '/posters/avengers-1.png',
     synopsis: 'Nick Fury assembles Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye to defend New York from Loki and the Chitauri.',
   },
   {
@@ -87,6 +93,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Reality Stone'],
+    defaultPoster: '/posters/thor-2.png',
     synopsis: 'Thor teams up with Loki to stop Malekith and the Dark Elves from plunging the universe into darkness with the Aether.',
   },
   {
@@ -98,6 +105,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/iron-man-3.png',
     synopsis: 'Haunted by the Battle of New York, Tony Stark confronts the Mandarin and Extremis conspiracy without relying solely on his armor.',
   },
   {
@@ -109,6 +117,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/cap-2.png',
     synopsis: 'Steve Rogers and Natasha Romanoff uncover Hydra’s infiltration of S.H.I.E.L.D. and face the brainwashed assassin Bucky Barnes.',
   },
   {
@@ -120,6 +129,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Power Stone'],
+    defaultPoster: '/posters/gotg-1.png',
     synopsis: 'Star-Lord, Gamora, Drax, Rocket, and Groot band together to keep the Power Stone out of Ronan the Accuser’s hands.',
   },
   {
@@ -131,6 +141,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/gotg-2.png',
     synopsis: 'The Guardians unravel the truth behind Peter Quill’s Celestial parentage on the living planet Ego.',
   },
   {
@@ -142,6 +153,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Mind Stone'],
+    defaultPoster: '/posters/avengers-2.png',
     synopsis: 'Tony Stark’s peacekeeping AI Ultron turns rogue in Sokovia, leading to the birth of Vision and the recruitment of Wanda Maximoff.',
   },
   {
@@ -153,6 +165,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/antman-1.png',
     synopsis: 'Master thief Scott Lang dons Hank Pym’s shrinking suit to pull off a heist that prevents Yellowjacket technology from being weaponized.',
   },
   {
@@ -164,6 +177,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Mind Stone'],
+    defaultPoster: '/posters/cap-3.png',
     synopsis: 'The Sokovia Accords fracture the Avengers into opposing factions led by Iron Man and Captain America.',
   },
   {
@@ -175,6 +189,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/black-widow.png',
     synopsis: 'Natasha Romanoff reunites with Yelena Belova and her surrogate Russian family to dismantle the Red Room.',
   },
   {
@@ -186,6 +201,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/black-panther-1.png',
     synopsis: 'T’Challa returns home to Wakanda to take the throne, only to be challenged by Erik Killmonger over Wakanda’s global isolation.',
   },
   {
@@ -197,6 +213,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/spider-man-1.png',
     synopsis: 'Peter Parker balances high school life in Queens with tracking down Adrian Toomes (the Vulture) and his Chitauri-tech weapons.',
   },
   {
@@ -208,6 +225,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Time Stone'],
+    defaultPoster: '/posters/doctor-strange-1.png',
     synopsis: 'Former neurosurgeon Stephen Strange masters the Mystic Arts at Kamar-Taj and uses the Time Stone to save Earth from Dormammu.',
   },
   {
@@ -219,6 +237,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Space Stone'],
+    defaultPoster: '/posters/thor-3.png',
     synopsis: 'Imprisoned on Sakaar without his hammer, Thor teams up with Hulk and Valkyrie to stop Hela from destroying Asgard.',
   },
   {
@@ -230,6 +249,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/antman-2.png',
     synopsis: 'Scott Lang and Hope van Dyne venture into the Quantum Realm to rescue Janet van Dyne just as the Snap strikes.',
   },
   {
@@ -241,6 +261,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Power Stone', 'Space Stone', 'Reality Stone', 'Soul Stone', 'Time Stone', 'Mind Stone'],
+    defaultPoster: '/posters/avengers-3.png',
     synopsis: 'The Avengers and Guardians fight across Earth and space to stop Thanos from completing the Infinity Gauntlet.',
   },
   {
@@ -252,6 +273,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Time Stone', 'Space Stone', 'Mind Stone', 'Reality Stone', 'Power Stone', 'Soul Stone'],
+    defaultPoster: '/posters/avengers-4.png',
     synopsis: 'Five years after the Snap, the surviving heroes launch a Quantum Realm Time Heist to undo Thanos’s devastation.',
   },
 
@@ -342,6 +364,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Multiverse',
     stones: [],
+    defaultPoster: '/posters/antman-3.png',
     synopsis: 'Pulled into the subatomic Quantum Realm, Scott Lang’s family clashes with exiled conqueror Kang.',
   },
   {
