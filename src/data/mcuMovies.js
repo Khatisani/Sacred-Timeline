@@ -287,6 +287,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/spider-man-2.png',
     synopsis: 'On a European school trip, Peter Parker is recruited by Nick Fury and Mysterio to battle Elemental illusions.',
   },
   {
@@ -298,6 +299,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/shang-chi.png',
     synopsis: 'Shang-Chi confronts his past and his father Wenwu’s Ten Rings organization to protect the hidden realm of Ta Lo.',
   },
   {
@@ -309,6 +311,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/eternals.png',
     synopsis: 'Immortal cosmic beings reunite after millennia to protect humanity from the Deviants and the Celestial Emergence.',
   },
   {
@@ -320,6 +323,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Multiverse',
     stones: [],
+    defaultPoster: '/posters/spider-man-3.png',
     synopsis: 'Doctor Strange’s botched memory spell tears open the Multiverse, pulling villains and Spider-Men from alternate realities into Earth-616.',
   },
   {
@@ -331,6 +335,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-838',
     stones: [],
+    defaultPoster: '/posters/doctor-strange-2.png',
     synopsis: 'Doctor Strange protects dimension-hopper America Chavez from the Scarlet Witch across Earth-616, Earth-838, and an incursion-scarred world.',
   },
   {
@@ -342,6 +347,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/thor-4.png',
     synopsis: 'Thor teams up with Jane Foster (Mighty Thor) and Valkyrie to stop Gorr the God Butcher from reaching Eternity.',
   },
   {
@@ -353,6 +359,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/black-panther-2.png',
     synopsis: 'Grieving King T’Challa, Wakanda defends its sovereignty against Namor and the underwater kingdom of Talokan.',
   },
   {
@@ -376,6 +383,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/gotg-3.png',
     synopsis: 'The Guardians embark on a high-stakes mission to save Rocket’s life from his creator, the High Evolutionary.',
   },
   {
@@ -387,6 +395,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Multiverse',
     stones: [],
+    defaultPoster: '/posters/the-marvels.png',
     synopsis: 'Carol Danvers, Monica Rambeau, and Kamala Khan swap places every time they use their powers, culminating in a tear in spacetime.',
   },
   {
@@ -398,6 +407,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-10005',
     stones: [],
+    defaultPoster: '/posters/deadpool-and-wolverine.png',
     synopsis: 'To save Earth-10005 after the death of its Anchor Being, Wade Wilson recruits a reluctant Wolverine variant inside the TVA Void.',
   },
   {
@@ -409,6 +419,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/cap-4.png',
     synopsis: 'Sam Wilson navigates an international incident involving President Thaddeus Ross (Red Hulk) and Celestial Island Adamantium.',
   },
   {
@@ -420,6 +431,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
+    defaultPoster: '/posters/thunderbolts.png',
     synopsis: 'A volatile crew of anti-heroes—Yelena Belova, Bucky Barnes, Red Guardian, Ghost, and U.S. Agent—are forced into a deadly covert trap.',
   },
   {
@@ -431,6 +443,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Earth-828',
     stones: [],
+    defaultPoster: '/posters/fantastic-four.png',
     synopsis: 'Set in a retro-futuristic 1960s Earth-828, Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm defend their world from Galactus and Silver Surfer.',
   },
   {
@@ -442,6 +455,7 @@ export const MCU_MOVIES = [
     saga: 'multiverse',
     earth: 'Multiverse',
     stones: [],
+    defaultPoster: '/posters/avengers-5.png',
     synopsis: 'Heroes across Earth-616, Earth-828, and the X-Men universe unite to confront Victor von Doom as realities collide.',
   },
 ];
