@@ -11,7 +11,6 @@ import {
 } from 'lucide-react';
 import { MCU_MOVIES } from '../data/mcuMovies';
 import { SAGAS } from '../data/sagasLore';
-import ImageUploader from '../components/ImageUploader';
 
 export default function WatchTrackerView({
   movieId,
@@ -20,7 +19,6 @@ export default function WatchTrackerView({
   customSagaBgs,
   onSelectMovie,
   onUpdateProgress,
-  onUploadMovieImage,
   onBackHome,
   onOpenSagaLore,
 }) {
@@ -37,8 +35,8 @@ export default function WatchTrackerView({
     description: '',
     notes: '',
   };
-  const customImage = customMovieImages[movie.id];
-  const customBg = customSagaBgs[movie.saga];
+  const posterSrc = customMovieImages?.[movie.id] || movie.defaultPoster || null;
+  const sagaBgSrc = customSagaBgs?.[movie.saga] || saga?.defaultBgImage || null;
 
   const handleToggleWatched = () => {
     const nextWatched = !progress.watched;
@@ -49,8 +47,8 @@ export default function WatchTrackerView({
     <div
       style={{
         minHeight: '100vh',
-        background: customBg
-          ? `linear-gradient(to bottom, rgba(18,16,22,0.82), rgba(18,16,22,0.96)), url(${customBg}) center/cover fixed`
+        background: sagaBgSrc
+          ? `linear-gradient(to bottom, rgba(18,16,22,0.82), rgba(18,16,22,0.96)), url(${sagaBgSrc}) center/cover fixed`
           : undefined,
         padding: '1.5rem 1.25rem 4rem',
       }}
@@ -108,7 +106,7 @@ export default function WatchTrackerView({
                   maxWidth: '400px',
                   overflow: 'hidden',
                   borderColor: saga.themeColor,
-                  boxShadow: `10px 10px 0px #0a090c`,
+                  boxShadow: '10px 10px 0px #0a090c',
                 }}
               >
                 {/* Saga Header Strip */}
@@ -132,8 +130,8 @@ export default function WatchTrackerView({
                 <div
                   style={{
                     height: '430px',
-                    background: customImage
-                      ? `url(${customImage}) center/cover no-repeat`
+                    background: posterSrc
+                      ? `url(${posterSrc}) center/cover no-repeat`
                       : 'linear-gradient(145deg, #2a213b 0%, #14101d 100%)',
                     position: 'relative',
                     display: 'flex',
@@ -142,23 +140,15 @@ export default function WatchTrackerView({
                     borderBottom: '3px solid #0a090c',
                   }}
                 >
-                  {!customImage && (
+                  {!posterSrc && (
                     <div style={{ textAlign: 'center', padding: '1.5rem' }}>
                       <Sparkles size={40} color={saga.themeColor} style={{ marginBottom: '0.5rem' }} />
-                      <p style={{ fontWeight: 700, fontSize: '1rem' }}>UPLOAD YOUR MOVIE POSTER</p>
+                      <p style={{ fontWeight: 700, fontSize: '1rem' }}>NO POSTER ART ADDED YET</p>
                       <p style={{ fontSize: '0.82rem', opacity: 0.75, marginTop: '0.25rem' }}>
-                        Customize this issue with your own cover art
+                        Add an image in public/posters/ to display cover art
                       </p>
                     </div>
                   )}
-
-                  <div style={{ position: 'absolute', bottom: '12px', right: '12px' }}>
-                    <ImageUploader
-                      label={customImage ? 'Replace Cover' : 'Upload Cover'}
-                      maxWidth={800}
-                      onUpload={(dataUrl) => onUploadMovieImage(movie.id, dataUrl)}
-                    />
-                  </div>
                 </div>
 
                 {/* Earth & Year Footer */}
