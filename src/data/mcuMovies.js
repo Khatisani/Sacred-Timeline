@@ -13,8 +13,21 @@ export const MCU_MOVIES = [
     synopsis: 'Steve Rogers transforms into super-soldier Captain America to stop Red Skull and Hydra from weaponizing the Tesseract.',
   },
   {
-    id: 'cap-marvel',
+    id: 'agent-carter-s1-2',
     order: 2,
+    title: 'Agent Carter (Seasons 1–2)',
+    timelineYear: '1946–1947',
+    releaseYear: 2015,
+    saga: 'infinity',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/agent-carter-s1-2.png',
+    synopsis: 'Peggy Carter works covertly for the Strategic Scientific Reserve in post-war New York and Los Angeles while aiding Howard Stark.',
+  },
+
+  {
+    id: 'cap-marvel',
+    order: 3,
     title: 'Captain Marvel',
     timelineYear: '1995',
     releaseYear: 2019,
@@ -26,7 +39,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'iron-man-1',
-    order: 3,
+    order: 4,
     title: 'Iron Man',
     timelineYear: '2008',
     releaseYear: 2008,
@@ -38,7 +51,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'iron-man-2',
-    order: 4,
+    order: 5,
     title: 'Iron Man 2',
     timelineYear: '2010',
     releaseYear: 2010,
@@ -50,7 +63,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'hulk',
-    order: 5,
+    order: 6,
     title: 'The Incredible Hulk',
     timelineYear: '2010',
     releaseYear: 2008,
@@ -62,7 +75,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'thor-1',
-    order: 6,
+    order: 7,
     title: 'Thor',
     timelineYear: '2010',
     releaseYear: 2011,
@@ -74,7 +87,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'avengers-1',
-    order: 7,
+    order: 8,
     title: 'The Avengers',
     timelineYear: '2012',
     releaseYear: 2012,
@@ -84,9 +97,23 @@ export const MCU_MOVIES = [
     defaultPoster: '/posters/avengers-1.png',
     synopsis: 'Nick Fury assembles Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye to defend New York from Loki and the Chitauri.',
   },
+
+  {
+    id: 'agents-of-shield-s1-3',
+    order: 9,
+    title: "Marvel's Agents of S.H.I.E.L.D. (Seasons 1–3)",
+    timelineYear: '2013–2016',
+    releaseYear: 2013,
+    saga: 'infinity',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/agents-of-shield-s1-3.jpg',
+    synopsis: 'Phil Coulson leads a S.H.I.E.L.D. team through Hydra’s fall, the rise of Inhumans, and cosmic threats.',
+  },
+
   {
     id: 'thor-2',
-    order: 8,
+    order: 10,
     title: 'Thor: The Dark World',
     timelineYear: '2013',
     releaseYear: 2013,
@@ -98,7 +125,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'iron-man-3',
-    order: 9,
+    order: 11,
     title: 'Iron Man 3',
     timelineYear: '2013',
     releaseYear: 2013,
@@ -110,7 +137,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'cap-2',
-    order: 10,
+    order: 12,
     title: 'Captain America: The Winter Soldier',
     timelineYear: '2014',
     releaseYear: 2014,
@@ -122,7 +149,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'gotg-1',
-    order: 11,
+    order: 13,
     title: 'Guardians of the Galaxy',
     timelineYear: '2014',
     releaseYear: 2014,
@@ -134,7 +161,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'gotg-2',
-    order: 12,
+    order: 14,
     title: 'Guardians of the Galaxy Vol. 2',
     timelineYear: '2014',
     releaseYear: 2017,
@@ -146,7 +173,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'avengers-2',
-    order: 13,
+    order: 15,
     title: 'Avengers: Age of Ultron',
     timelineYear: '2015',
     releaseYear: 2015,
@@ -158,7 +185,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'ant-man-1',
-    order: 14,
+    order: 16,
     title: 'Ant-Man',
     timelineYear: '2015',
     releaseYear: 2015,
@@ -170,7 +197,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'cap-3',
-    order: 15,
+    order: 17,
     title: 'Captain America: Civil War',
     timelineYear: '2016',
     releaseYear: 2016,
@@ -182,7 +209,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'black-widow',
-    order: 16,
+    order: 18,
     title: 'Black Widow',
     timelineYear: '2016',
     releaseYear: 2021,
@@ -194,7 +221,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'black-panther-1',
-    order: 17,
+    order: 19,
     title: 'Black Panther',
     timelineYear: '2016',
     releaseYear: 2018,
@@ -206,7 +233,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'spider-man-1',
-    order: 18,
+    order: 20,
     title: 'Spider-Man: Homecoming',
     timelineYear: '2016',
     releaseYear: 2017,
@@ -218,7 +245,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'doctor-strange-1',
-    order: 19,
+    order: 21,
     title: 'Doctor Strange',
     timelineYear: '2016–2017',
     releaseYear: 2016,
@@ -230,7 +257,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'thor-3',
-    order: 20,
+    order: 22,
     title: 'Thor: Ragnarok',
     timelineYear: '2017',
     releaseYear: 2017,
@@ -240,9 +267,22 @@ export const MCU_MOVIES = [
     defaultPoster: '/posters/thor-3.png',
     synopsis: 'Imprisoned on Sakaar without his hammer, Thor teams up with Hulk and Valkyrie to stop Hela from destroying Asgard.',
   },
+
+  {
+    id: 'agents-of-shield-s4-5',
+    order: 23,
+    title: "Marvel's Agents of S.H.I.E.L.D. (Seasons 4–5)",
+    timelineYear: '2016–2018',
+    releaseYear: 2016,
+    saga: 'infinity',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/agents-of-shield-s4-5.jpg',
+    synopsis: 'S.H.I.E.L.D. faces Ghost Rider, LMDs, the Framework, and a fractured future Earth around the time of Thanos’s arrival.',
+  },
   {
     id: 'ant-man-2',
-    order: 21,
+    order: 24,
     title: 'Ant-Man and the Wasp',
     timelineYear: '2018',
     releaseYear: 2018,
@@ -254,7 +294,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'avengers-3',
-    order: 22,
+    order: 25,
     title: 'Avengers: Infinity War',
     timelineYear: '2018',
     releaseYear: 2018,
@@ -266,7 +306,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'avengers-4',
-    order: 23,
+    order: 26,
     title: 'Avengers: Endgame',
     timelineYear: '2023',
     releaseYear: 2019,
@@ -280,7 +320,7 @@ export const MCU_MOVIES = [
   // === THE MULTIVERSE SAGA ===
   {
     id: 'loki-s1',
-    order: 24,
+    order: 27,
     format: 'Series',
     title: 'Loki (Season 1)',
     timelineYear: 'Outside Time',
@@ -294,7 +334,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'what-if-s1',
-    order: 25,
+    order: 28,
     format: 'Series',
     title: 'What If...? (Season 1)',
     timelineYear: 'Multiverse',
@@ -305,9 +345,72 @@ export const MCU_MOVIES = [
     defaultPoster: '/posters/what-if-1.png',
     synopsis: 'The Watcher observes alternate branches of the Multiverse—from Captain Carter to Strange Supreme and Infinity Ultron.',
   },
+
+  {
+    id: 'what-if-s2',
+    order: 29,
+    title: 'What If...? (Season 2)',
+    timelineYear: 'Multiverse',
+    releaseYear: 2023,
+    saga: 'multiverse',
+    earth: 'Cross-Multiverse / Void',
+    stones: ['Space Stone', 'Time Stone'],
+    defaultPoster: '/posters/what-if-s2.jpg',
+    synopsis: 'The Watcher explores new branched realities, introducing Mohawk hero Kahhori and Captain Carter’s battle against Strange Supreme.',
+  },
+  {
+    id: 'what-if-s3',
+    order: 30,
+    title: 'What If...? (Season 3)',
+    timelineYear: 'Multiverse',
+    releaseYear: 2024,
+    saga: 'multiverse',
+    earth: 'Cross-Multiverse / Void',
+    stones: [],
+    defaultPoster: '/posters/what-if-s3.jpg',
+    synopsis: 'The Watcher faces judgment from the Eminence and Fifth Dimension Watchers as Multiverse variants unite in the final season.',
+  },
+
+  {
+    id: 'x-men-97-s1',
+    order: 31,
+    title: "X-Men '97 (Season 1)",
+    timelineYear: '1997 / Multiverse',
+    releaseYear: 2024,
+    saga: 'multiverse',
+    earth: 'Cross-Multiverse / Void',
+    stones: [],
+    defaultPoster: '/posters/x-men-97-s1.jpg',
+    synopsis: 'Following the loss of Professor X, Cyclops, Jean Grey, Storm, and the X-Men face Sentinel threats, Magneto’s leadership, and Bastion.',
+  },
+  {
+    id: 'x-men-97-s2',
+    order: 32,
+    title: "X-Men '97 (Season 2)",
+    timelineYear: 'Time-Displaced / Multiverse',
+    releaseYear: 2026,
+    saga: 'multiverse',
+    earth: 'Cross-Multiverse / Void',
+    stones: [],
+    defaultPoster: '/posters/x-men-97-s2.jpg',
+    synopsis: 'Scattered across past and future eras after Asteroid M, the X-Men confront Apocalypse and En Sabah Nur.',
+  },
+  {
+    id: 'agents-of-shield-s6-7',
+    order: 33,
+    title: "Marvel's Agents of S.H.I.E.L.D. (Seasons 6–7)",
+    timelineYear: 'Time-Displaced / Multiverse',
+    releaseYear: 2019,
+    saga: 'multiverse',
+    earth: 'Cross-Multiverse / Void',
+    stones: [],
+    defaultPoster: '/posters/agents-of-shield-s6-7.jpg',
+    synopsis: 'The S.H.I.E.L.D. team battles Chronicoms across historical eras and branched timelines aboard the Zephyr.',
+  },
+
   {
     id: 'wandavision',
-    order: 26,
+    order: 34,
     format: 'Series',
     title: 'WandaVision',
     timelineYear: '2023',
@@ -320,7 +423,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'falcon-winter-soldier',
-    order: 27,
+    order: 35,
     format: 'Series',
     title: 'The Falcon and the Winter Soldier',
     timelineYear: '2024',
@@ -334,7 +437,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'shang-chi',
-    order: 25,
+    order: 36,
     title: 'Shang-Chi and the Legend of the Ten Rings',
     timelineYear: '2024',
     releaseYear: 2021,
@@ -346,7 +449,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'eternals',
-    order: 26,
+    order: 37,
     title: 'Eternals',
     timelineYear: '2024',
     releaseYear: 2021,
@@ -359,7 +462,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'spider-man-2',
-    order: 24,
+    order: 38,
     title: 'Spider-Man: Far From Home',
     timelineYear: '2024',
     releaseYear: 2019,
@@ -372,7 +475,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'spider-man-3',
-    order: 27,
+    order:39,
     title: 'Spider-Man: No Way Home',
     timelineYear: '2024',
     releaseYear: 2021,
@@ -384,7 +487,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'doctor-strange-2',
-    order: 28,
+    order: 40,
     title: 'Doctor Strange in the Multiverse of Madness',
     timelineYear: '2024',
     releaseYear: 2022,
@@ -397,7 +500,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'hawkeye',
-    order: 33,
+    order: 41,
     format: 'Series',
     title: 'Hawkeye',
     timelineYear: '2024',
@@ -411,7 +514,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'moon-knight',
-    order: 34,
+    order: 42,
     format: 'Series',
     title: 'Moon Knight',
     timelineYear: '2025',
@@ -425,7 +528,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'black-panther-2',
-    order: 30,
+    order: 43,
     title: 'Black Panther: Wakanda Forever',
     timelineYear: '2025',
     releaseYear: 2022,
@@ -438,7 +541,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'she-hulk',
-    order: 36,
+    order: 44,
     format: 'Series',
     title: 'She-Hulk: Attorney at Law',
     timelineYear: '2025',
@@ -452,7 +555,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'ms-marvel',
-    order: 37,
+    order: 45,
     format: 'Series',
     title: 'Ms. Marvel',
     timelineYear: '2025',
@@ -466,7 +569,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'thor-4',
-    order: 29,
+    order: 46,
     title: 'Thor: Love and Thunder',
     timelineYear: '2024',
     releaseYear: 2022,
@@ -479,7 +582,7 @@ export const MCU_MOVIES = [
   
   {
     id: 'ant-man-3',
-    order: 31,
+    order: 47,
     title: 'Ant-Man and the Wasp: Quantumania',
     timelineYear: '2026',
     releaseYear: 2023,
@@ -491,7 +594,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'gotg-3',
-    order: 32,
+    order: 48,
     title: 'Guardians of the Galaxy Vol. 3',
     timelineYear: '2026',
     releaseYear: 2023,
@@ -504,7 +607,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'secret-invasion',
-    order: 41,
+    order: 49,
     format: 'Series',
     title: 'Secret Invasion',
     timelineYear: '2026',
@@ -517,7 +620,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'the-marvels',
-    order: 33,
+    order: 50,
     title: 'The Marvels',
     timelineYear: '2026',
     releaseYear: 2023,
@@ -530,7 +633,7 @@ export const MCU_MOVIES = [
 
   {
     id: 'loki-s2',
-    order: 43,
+    order: 51,
     format: 'Series',
     title: 'Loki (Season 2)',
     timelineYear: 'Outside Time',
@@ -543,7 +646,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'agatha-all-along',
-    order: 44,
+    order: 52,
     format: 'Series',
     title: 'Agatha All Along',
     timelineYear: '2026',
@@ -556,8 +659,59 @@ export const MCU_MOVIES = [
   },
 
   {
+    id: 'eyes-of-wakanda',
+    order: 53,
+    title: 'Eyes of Wakanda',
+    timelineYear: 'Ancient – 2025',
+    releaseYear: 2025,
+    saga: 'multiverse',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/eyes-of-wakanda.jpg',
+    synopsis: 'Throughout Wakandan history, Hatut Zeraze warriors travel the globe to recover dangerous vibranium artifacts.',
+  },
+
+  {
+    id: 'ironheart',
+    order: 54,
+    title: 'Ironheart',
+    timelineYear: '2025',
+    releaseYear: 2025,
+    saga: 'multiverse',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/ironheart.jpg',
+    synopsis: 'Genius inventor Riri Williams returns to Chicago and pits her advanced armor technology against Parker Robbins (The Hood).',
+  },
+
+  {
+    id: 'marvel-zombies',
+    order: 55,
+    title: 'Marvel Zombies',
+    timelineYear: 'Alternate 2018',
+    releaseYear: 2025,
+    saga: 'multiverse',
+    earth: 'Cross-Multiverse / Void',
+    stones: ['Mind Stone'],
+    defaultPoster: '/posters/marvel-zombies.jpg',
+    synopsis: 'A new generation of heroes fights for survival across a post-apocalyptic reality overrun by zombie Avengers.',
+  },
+  {
+    id: 'wonder-man',
+    order: 55,
+    title: 'Wonder Man',
+    timelineYear: '2026',
+    releaseYear: 2026,
+    saga: 'multiverse',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/wonder-man.jpg',
+    synopsis: 'Actor Simon Williams auditions for a superhero reboot while hiding real ionic superpowers alongside Trevor Slattery.',
+  },
+
+  {
     id: 'deadpool-wolverine',
-    order: 34,
+    order: 56,
     title: 'Deadpool & Wolverine',
     timelineYear: '2026 / Void',
     releaseYear: 2024,
@@ -569,7 +723,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'cap-4',
-    order: 35,
+    order: 57,
     title: 'Captain America: Brave New World',
     timelineYear: '2027',
     releaseYear: 2025,
@@ -581,17 +735,29 @@ export const MCU_MOVIES = [
   },
 
   {
-    id: 'daredevil-born-again',
-    order: 47,
-    format: 'Series',
-    title: 'Daredevil: Born Again',
+    id: 'daredevil-born-again-s1',
+    order: 58,
+    title: 'Daredevil: Born Again (Season 1)',
     timelineYear: '2027',
     releaseYear: 2025,
     saga: 'multiverse',
     earth: 'Earth-616',
     stones: [],
-    defaultPoster: '/posters/daredevil-born-again.png',
+    defaultPoster: '/posters/daredevil-born-again-s1.jpg',
     synopsis: 'Matt Murdock fights for justice in New York as Wilson Fisk rises to power as Mayor.',
+  },
+
+  {
+    id: 'daredevil-born-again-s2',
+    order: 59,
+    title: 'Daredevil: Born Again (Season 2)',
+    timelineYear: '2027',
+    releaseYear: 2026,
+    saga: 'multiverse',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/daredevil-born-again-s2.jpg',
+    synopsis: 'Matt Murdock leads an underground resistance in New York against Mayor Wilson Fisk’s Anti-Vigilante Task Force.',
   },
 
   {
@@ -607,8 +773,21 @@ export const MCU_MOVIES = [
     synopsis: 'A volatile crew of anti-heroes—Yelena Belova, Bucky Barnes, Red Guardian, Ghost, and U.S. Agent—are forced into a deadly covert trap.',
   },
   {
-    id: 'fantastic-four',
+    id: 'vision-quest',
     order: 37,
+    title: 'VisionQuest',
+    timelineYear: '2027',
+    releaseYear: 2026,
+    saga: 'multiverse',
+    earth: 'Earth-616',
+    stones: [],
+    defaultPoster: '/posters/vision-quest.jpg',
+    synopsis: 'Rebuilt as White Vision with his restored memories, Vision searches for purpose and identity while confronting Ultron’s legacy.',
+  },
+
+  {
+    id: 'fantastic-four',
+    order: 38,
     title: 'The Fantastic Four: First Steps',
     timelineYear: '1960s Retro-Future',
     releaseYear: 2025,
@@ -620,7 +799,7 @@ export const MCU_MOVIES = [
   },
   {
     id: 'avengers-doomsday',
-    order: 38,
+    order: 40,
     title: 'Avengers: Doomsday',
     timelineYear: 'Multiversal Convergence',
     releaseYear: 2026,
