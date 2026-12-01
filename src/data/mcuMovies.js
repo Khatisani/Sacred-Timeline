@@ -9,6 +9,7 @@ export const MCU_MOVIES = [
     saga: 'infinity',
     earth: 'Earth-616',
     stones: ['Space Stone'],
+    defaultPoster: '/posters/cap-1.jpg',
     synopsis: 'Steve Rogers transforms into super-soldier Captain America to stop Red Skull and Hydra from weaponizing the Tesseract.',
   },
   {

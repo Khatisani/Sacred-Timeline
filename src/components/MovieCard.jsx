@@ -70,7 +70,7 @@ export default function MovieCard({
         style={{
           height: '210px',
           background: posterSrc
-            ? `url(${posterSrc}) center/cover no-repeat`
+            ? `url(${posterSrc}) 0% 5% /cover no-repeat`
             : 'linear-gradient(135deg, #2b2438 0%, #16121e 100%)',
           position: 'relative',
           display: 'flex',
