@@ -1,6 +1,15 @@
 import { CheckCircle2, Star, Play, Sparkles } from 'lucide-react';
-import ImageUploader from './ImageUploader';
 import { SAGAS } from '../data/sagasLore';
+
+function getComicSfx(movie) {
+  if (movie.id === 'avengers-doomsday') return 'DOOM!';
+  if (movie.id === 'avengers-3' || movie.id === 'avengers-4') return 'SNAP!';
+  if (movie.id.includes('spider-man')) return 'THWIP!';
+  if (movie.id.includes('thor')) return 'THOOM!';
+  if (movie.id.includes('iron-man')) return 'ZAP!';
+  if (movie.id.includes('doctor-strange')) return 'SHIELD!';
+  return 'BAM!';
+}
 
 export default function MovieCard({
   movie,
@@ -8,11 +17,11 @@ export default function MovieCard({
   customImage,
   isCurrent,
   onSelectMovie,
-  onUploadImage,
 }) {
   const saga = SAGAS[movie.saga];
   const watched = progress?.watched;
   const rating = progress?.rating || 0;
+  const posterSrc = customImage || movie.defaultPoster || null;
 
   return (
     <article
@@ -56,12 +65,12 @@ export default function MovieCard({
         </span>
       </div>
 
-      {/* Movie Poster / Custom Art Slot */}
+      {/* Movie Poster Slot */}
       <div
         style={{
           height: '210px',
-          background: customImage
-            ? `url(${customImage}) center/cover no-repeat`
+          background: posterSrc
+            ? `url(${posterSrc}) center/cover no-repeat`
             : 'linear-gradient(135deg, #2b2438 0%, #16121e 100%)',
           position: 'relative',
           display: 'flex',
@@ -70,10 +79,10 @@ export default function MovieCard({
           borderBottom: '3px solid #0a090c',
         }}
       >
-        {!customImage && (
+        {!posterSrc && (
           <div style={{ textAlign: 'center', padding: '1rem', opacity: 0.75 }}>
             <Sparkles size={28} style={{ marginBottom: '0.35rem', color: saga?.themeColor }} />
-            <p style={{ fontSize: '0.85rem', fontWeight: 700 }}>NO ART UPLOADED YET</p>
+            <p style={{ fontSize: '0.85rem', fontWeight: 700 }}>NO ART ADDED YET</p>
           </div>
         )}
 
@@ -122,13 +131,23 @@ export default function MovieCard({
           </div>
         )}
 
-        {/* Bottom-Right Upload Art Trigger */}
-        <div style={{ position: 'absolute', bottom: '8px', right: '8px', transform: 'scale(0.85)', transformOrigin: 'bottom right' }}>
-          <ImageUploader
-            label={customImage ? 'Change Art' : 'Upload Art'}
-            maxWidth={600}
-            onUpload={(dataUrl) => onUploadImage(movie.id, dataUrl)}
-          />
+        {/* Comic SFX Badge */}
+        <div
+          style={{
+            position: 'absolute',
+            bottom: '10px',
+            left: '10px',
+            background: '#ffd60a',
+            color: '#0a090c',
+            border: '2px solid #0a090c',
+            padding: '0.15rem 0.5rem',
+            fontFamily: "'Bangers', cursive",
+            fontSize: '1rem',
+            letterSpacing: '1px',
+            transform: 'rotate(-6deg)',
+          }}
+        >
+          {getComicSfx(movie)}
         </div>
       </div>
 

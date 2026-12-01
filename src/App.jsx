@@ -81,7 +81,7 @@ export default function App() {
               <span style={{ color: '#ffd60a' }}>
                 {isSupabaseConfigured
                   ? 'LOCAL BROWSER SAVE (SIGN IN TO SYNC ACCOUNT)'
-                  : 'LOCAL BROWSER SAVE (ADD SUPABASE KEYS IN .ENV.LOCAL FOR CLOUD)'}
+                  : 'LOCAL BROWSER SAVE '}
               </span>
             </>
           )}
