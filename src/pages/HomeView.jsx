@@ -3,7 +3,6 @@ import { Play, Globe, BookOpen, CheckSquare } from 'lucide-react';
 import { MCU_MOVIES } from '../data/mcuMovies';
 import { SAGAS, EARTHS } from '../data/sagasLore';
 import MovieCard from '../components/MovieCard';
-import ImageUploader from '../components/ImageUploader';
 
 export default function HomeView({
   currentMovieId,
@@ -13,17 +12,30 @@ export default function HomeView({
   onContinueWatching,
   onSelectMovie,
   onEnterSaga,
-  onUploadMovieImage,
-  onUploadSagaBg,
 }) {
   const [selectedEarth, setSelectedEarth] = useState('ALL');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [watchFilter, setWatchFilter] = useState('ALL');
 
   const currentMovie = MCU_MOVIES.find((m) => m.id === currentMovieId) || MCU_MOVIES[0];
   const watchedCount = Object.values(movieProgress).filter((p) => p?.watched).length;
 
   const filteredMovies = MCU_MOVIES.filter((movie) => {
-    if (selectedEarth === 'ALL') return true;
-    return movie.earth === selectedEarth;
+    const matchesEarth = selectedEarth === 'ALL' || movie.earth === selectedEarth;
+    const isWatched = Boolean(movieProgress[movie.id]?.watched);
+    const matchesWatch =
+      watchFilter === 'ALL' ||
+      (watchFilter === 'WATCHED' && isWatched) ||
+      (watchFilter === 'UNWATCHED' && !isWatched);
+    const q = searchQuery.trim().toLowerCase();
+    const matchesSearch =
+      !q ||
+      movie.title.toLowerCase().includes(q) ||
+      movie.timelineYear.toLowerCase().includes(q) ||
+      movie.earth.toLowerCase().includes(q) ||
+      movie.stones?.some((s) => s.toLowerCase().includes(q));
+
+    return matchesEarth && matchesWatch && matchesSearch;
   });
 
   return (
@@ -52,7 +64,17 @@ export default function HomeView({
           <p style={{ marginTop: '0.65rem', fontSize: '1.05rem', lineHeight: 1.5, color: '#e2dce8' }}>
             Watch the Marvel Cinematic Universe in true chronological order, explore Saga lore &amp; Infinity Stone guides, and log your ratings and notes before <strong>Avengers: Doomsday</strong> arrives.
           </p>
-          <div style={{ marginTop: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.9rem', fontWeight: 700, color: '#00f5d4' }}>
+          <div
+            style={{
+              marginTop: '0.9rem',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.75rem',
+              fontSize: '0.9rem',
+              fontWeight: 700,
+              color: '#00f5d4',
+            }}
+          >
             <CheckSquare size={18} />
             <span>
               PROGRESS: {watchedCount} / {MCU_MOVIES.length} ISSUES WATCHED
@@ -101,7 +123,7 @@ export default function HomeView({
           }}
         >
           {Object.values(SAGAS).map((saga) => {
-            const customBg = customSagaBgs[saga.id];
+            const bgImage = customSagaBgs?.[saga.id] || saga.defaultBgImage;
             return (
               <div
                 key={saga.id}
@@ -112,8 +134,8 @@ export default function HomeView({
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
-                  background: customBg
-                    ? `linear-gradient(to top, rgba(10,9,12,0.92), rgba(10,9,12,0.45)), url(${customBg}) center/cover no-repeat`
+                  background: bgImage
+                    ? `linear-gradient(to top, rgba(10,9,12,0.92), rgba(10,9,12,0.45)), url(${bgImage}) center/cover no-repeat`
                     : saga.defaultBg,
                   borderColor: saga.themeColor,
                 }}
@@ -148,12 +170,6 @@ export default function HomeView({
                     <BookOpen size={18} />
                     ENTER TIMELINE
                   </button>
-                  <ImageUploader
-                    label={customBg ? 'Change Saga Bg' : 'Upload Saga Bg'}
-                    variant="btn-accent"
-                    maxWidth={1280}
-                    onUpload={(dataUrl) => onUploadSagaBg(saga.id, dataUrl)}
-                  />
                 </div>
               </div>
             );
@@ -190,6 +206,62 @@ export default function HomeView({
         </div>
       </section>
 
+      {/* Search & Watched Filter Bar */}
+      <div
+        style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          gap: '0.85rem',
+          marginBottom: '1.25rem',
+        }}
+      >
+        <input
+          type="text"
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
+          placeholder="Search movie, year, Earth, or Infinity Stone..."
+          style={{
+            flex: '1 1 260px',
+            background: '#1e1a26',
+            color: '#f8f9fa',
+            border: '3px solid #0a090c',
+            boxShadow: '4px 4px 0px #0a090c',
+            borderRadius: '4px',
+            padding: '0.6rem 0.9rem',
+            fontFamily: 'inherit',
+            fontSize: '0.95rem',
+          }}
+        />
+
+        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+          {[
+            { id: 'ALL', label: 'All Issues' },
+            { id: 'UNWATCHED', label: 'Unwatched' },
+            { id: 'WATCHED', label: 'Watched' },
+          ].map((tab) => {
+            const active = watchFilter === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                className={`comic-btn ${active ? 'btn-accent' : ''}`}
+                style={{
+                  background: active ? '#ff70a6' : '#1e1a26',
+                  color: active ? '#0a090c' : '#f8f9fa',
+                  fontSize: '0.95rem',
+                  padding: '0.5rem 0.9rem',
+                }}
+                onClick={() => setWatchFilter(tab.id)}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       {/* Chronological Movie Grid */}
       <section>
         <div
@@ -204,10 +276,9 @@ export default function HomeView({
               key={movie.id}
               movie={movie}
               progress={movieProgress[movie.id]}
-              customImage={customMovieImages[movie.id]}
+              customImage={customMovieImages?.[movie.id]}
               isCurrent={movie.id === currentMovieId}
               onSelectMovie={onSelectMovie}
-              onUploadImage={onUploadMovieImage}
             />
           ))}
         </div>
