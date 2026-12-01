@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Gem, Skull, Sparkles, Film, Play } from 'lucide-react';
 import { SAGAS } from '../data/sagasLore';
 import { MCU_MOVIES } from '../data/mcuMovies';
-import ImageUploader from '../components/ImageUploader';
 import MovieCard from '../components/MovieCard';
 
 export default function SagaLoreView({
@@ -12,12 +11,10 @@ export default function SagaLoreView({
   customMovieImages,
   customSagaBgs,
   onSelectMovie,
-  onUploadMovieImage,
-  onUploadSagaBg,
   onBackHome,
 }) {
   const saga = SAGAS[sagaId] || SAGAS.infinity;
-  const customBg = customSagaBgs[saga.id];
+  const sagaBgSrc = customSagaBgs?.[saga.id] || saga.defaultBgImage || null;
   const [showWelcome, setShowWelcome] = useState(true);
 
   useEffect(() => {
@@ -60,8 +57,8 @@ export default function SagaLoreView({
               textAlign: 'center',
               padding: '2rem',
               cursor: 'pointer',
-              background: customBg
-                ? `linear-gradient(rgba(10,9,12,0.55), rgba(10,9,12,0.85)), url(${customBg}) center/cover no-repeat`
+              background: sagaBgSrc
+                ? `linear-gradient(rgba(10,9,12,0.55), rgba(10,9,12,0.85)), url(${sagaBgSrc}) center/cover no-repeat`
                 : saga.defaultBg,
             }}
           >
@@ -117,8 +114,8 @@ export default function SagaLoreView({
         transition={{ duration: 0.6 }}
         style={{
           minHeight: '100vh',
-          background: customBg
-            ? `linear-gradient(to bottom, rgba(18,16,22,0.75), rgba(18,16,22,0.97)), url(${customBg}) center/cover fixed`
+          background: sagaBgSrc
+            ? `linear-gradient(to bottom, rgba(18,16,22,0.75), rgba(18,16,22,0.97)), url(${sagaBgSrc}) center/cover fixed`
             : undefined,
           padding: '1.5rem 1.25rem 4rem',
         }}
@@ -150,12 +147,6 @@ export default function SagaLoreView({
                 <Play size={16} />
                 REPLAY INTRO
               </button>
-              <ImageUploader
-                label={customBg ? 'Change Timeline Bg' : 'Upload Timeline Bg'}
-                variant="btn-accent"
-                maxWidth={1280}
-                onUpload={(dataUrl) => onUploadSagaBg(saga.id, dataUrl)}
-              />
             </div>
           </div>
 
@@ -235,87 +226,3 @@ export default function SagaLoreView({
                 style={{
                   display: 'grid',
                   gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-                  gap: '1.25rem',
-                }}
-              >
-                {saga.infinityStones.map((stone) => (
-                  <div
-                    key={stone.name}
-                    className="comic-panel"
-                    style={{
-                      padding: '1.35rem',
-                      borderColor: stone.color,
-                      background: 'rgba(18, 16, 22, 0.95)',
-                    }}
-                  >
-                    <h3 style={{ fontSize: '1.45rem', color: stone.color, marginBottom: '0.45rem' }}>
-                      {stone.name}
-                    </h3>
-                    <p style={{ fontSize: '0.94rem', lineHeight: 1.5, color: '#e2dce8', marginBottom: '0.9rem' }}>
-                      {stone.power}
-                    </p>
-
-                    <div style={{ fontSize: '0.78rem', fontWeight: 700, color: '#ffd60a', marginBottom: '0.45rem' }}>
-                      KEY MOVIES TO WATCH (CLICK TO OPEN):
-                    </div>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-                      {stone.movies.map((movieTitle) => (
-                        <button
-                          key={movieTitle}
-                          type="button"
-                          onClick={() => handleOpenMovieByTitle(movieTitle)}
-                          style={{
-                            background: '#2b2438',
-                            color: '#fff',
-                            border: '2px solid #0a090c',
-                            borderRadius: '4px',
-                            padding: '0.25rem 0.55rem',
-                            fontSize: '0.8rem',
-                            fontWeight: 700,
-                            cursor: 'pointer',
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '0.3rem',
-                          }}
-                        >
-                          <Film size={13} color={stone.color} />
-                          {movieTitle}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
-          )}
-
-          {/* Movies in This Saga Timeline */}
-          <section>
-            <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: '#fff' }}>
-              {saga.title} CHRONOLOGICAL ISSUES ({sagaMovies.length})
-            </h2>
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))',
-                gap: '1.35rem',
-              }}
-            >
-              {sagaMovies.map((movie) => (
-                <MovieCard
-                  key={movie.id}
-                  movie={movie}
-                  progress={movieProgress[movie.id]}
-                  customImage={customMovieImages[movie.id]}
-                  isCurrent={false}
-                  onSelectMovie={onSelectMovie}
-                  onUploadImage={onUploadMovieImage}
-                />
-              ))}
-            </div>
-          </section>
-        </div>
-      </motion.div>
-    </div>
-  );
-}
